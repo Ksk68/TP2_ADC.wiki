@@ -30,4 +30,4 @@ A aplicação permite que proprietários de negócios registem os seus estabelec
 ## 🛠️ Implementação Técnica
 
 ### Gestão de Exceções e Integridade
-Todas as entradas de dados nos *setters* das classes `Cliente` e `Estabelecimento` são validadas imediatamente. 
+Todas as entradas de dados nos *setters* das classes `Cliente`, `Estabelecimento` e `Marcação` são validadas imediatamente. 
